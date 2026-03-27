@@ -23,6 +23,6 @@ gem "simplecov", "~> 0.21"
 gem "kumi-parser", "0.0.30"
 
 group :development do
-  gem "ruby-lsp", "~> 0.26.1"
+  gem "ruby-lsp", "~> 0.26.9"
   gem "ruby-lsp-rspec", "~> 0.1.27"
 end
